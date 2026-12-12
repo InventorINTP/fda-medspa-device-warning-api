@@ -1,0 +1,52 @@
+{
+  "title": "FDA MedSpa Device Warning API",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Device, brand or manufacturer",
+      "description": "Search term",
+      "type": "string",
+      "editor": "textfield",
+      "prefill": "laser"
+    },
+    "firm": {
+      "title": "Firm legal name",
+      "description": "For warning letters",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "limit": {
+      "title": "Limit",
+      "description": "Records per section",
+      "type": "integer",
+      "editor": "number",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "fdaDashboardUser": {
+      "title": "fdaDashboardUser",
+      "description": "Exported as FDA_DASHBOARD_USER. Optional.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "openFdaApiKey": {
+      "title": "openFdaApiKey",
+      "description": "Stored encrypted; exported as OPENFDA_API_KEY.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "fdaDashboardKey": {
+      "title": "fdaDashboardKey",
+      "description": "Stored encrypted; exported as FDA_DASHBOARD_KEY.",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "query"
+  ]
+}
