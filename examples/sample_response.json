@@ -1,0 +1,89 @@
+{
+  "query": "example laser",
+  "firm": "example laser",
+  "complete": false,
+  "summary": {
+    "clearances_510k": 1,
+    "adverse_events_maude": 1,
+    "recalls": 1
+  },
+  "clearances_510k": {
+    "total": 1,
+    "records": [
+      {
+        "k_number": "K000000",
+        "device_name": "Example Laser",
+        "applicant": null,
+        "decision_date": null,
+        "decision_description": null,
+        "product_code": null
+      }
+    ]
+  },
+  "adverse_events_maude": {
+    "total": 1,
+    "by_event_type": {
+      "Injury": 2
+    },
+    "records": [
+      {
+        "report_number": "R1",
+        "date_received": null,
+        "event_type": "Injury",
+        "devices": [
+          {
+            "brand_name": "EXAMPLE",
+            "manufacturer": null
+          }
+        ]
+      }
+    ],
+    "caveat": "MAUDE reports are unverified, may be duplicated, and do not establish that the device caused the event."
+  },
+  "recalls": {
+    "total": 1,
+    "records": [
+      {
+        "res_event_number": null,
+        "recalling_firm": "Example Devices",
+        "product_description": null,
+        "reason_for_recall": null,
+        "event_date_initiated": null,
+        "recall_status": null
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "openFDA device 510(k)",
+      "jurisdiction": "US",
+      "status": "checked",
+      "detail": "",
+      "reference": "https://open.fda.gov/apis/device/"
+    },
+    {
+      "source": "openFDA device adverse events (MAUDE)",
+      "jurisdiction": "US",
+      "status": "checked",
+      "detail": "",
+      "reference": "https://open.fda.gov/apis/device/"
+    },
+    {
+      "source": "openFDA device recalls",
+      "jurisdiction": "US",
+      "status": "checked",
+      "detail": "",
+      "reference": "https://open.fda.gov/apis/device/"
+    },
+    {
+      "source": "FDA Data Dashboard compliance actions (warning letters)",
+      "jurisdiction": "US",
+      "status": "not_configured",
+      "detail": "Set FDA_DASHBOARD_USER + FDA_DASHBOARD_KEY",
+      "reference": "https://datadashboard.fda.gov/oii/api/index.htm"
+    }
+  ],
+  "note": "A 510(k) is a clearance, not an approval. Zero results may reflect a different legal or trade name.",
+  "disclaimer": "Screening aid only. Not legal, medical or regulatory advice. 'no_match' means nothing matched in the sources marked 'checked'; it is not a clearance.",
+  "provider": "ClearLabel Labs / InventorINTP"
+}
